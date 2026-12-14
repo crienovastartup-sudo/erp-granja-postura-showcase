@@ -3,7 +3,7 @@
 > **Vitrine.** O código-fonte deste sistema é privado. Este repositório mostra o que o sistema faz.
 > Projeto sob gestão de [David Araújo](https://www.linkedin.com/in/davidjaraujo) · INTERA Technology
 
-![Tela inicial](screenshots/01-inicio.png)
+![Visão geral](screenshots/02-visao-geral.png)
 
 ## O problema
 
@@ -22,6 +22,8 @@ Um ERP único, multiempresa e multifilial, que liga a produção no galpão ao f
 - Classificação de ovos por calibre, com margem por calibre
 - Rastreabilidade do ovo até o galpão e o lote de origem
 - Bem-estar animal, inspeção sanitária e controle de pragas
+- Monitoramento IoT dos galpões
+- Alerta de lotes próximos da validade
 
 **Comercial e logística**
 - Vendas com carrinho, comissão por vendedor e gerente, e status do pedido até o faturamento
@@ -35,7 +37,9 @@ Um ERP único, multiempresa e multifilial, que liga a produção no galpão ao f
 - Contas a pagar e receber, plano de contas e DRE automática
 - Relatório gerencial com EBITDA, ROI, payback, comparativo entre filiais e previsão de caixa
 - Fábrica de ração, compras, almoxarifado e imobilizado
-- RH, CRM, tarefas, chamados, central de ajuda e mensagens internas
+- RH e folha de pagamento, CRM, contratos de fornecimento, tarefas, chamados, central de ajuda e mensagens internas
+- Segurança patrimonial e controle de visitantes
+- Ranking de vendedores, produtos e clientes no painel inicial
 
 **Segurança**
 - Login com sessão por token, permissões por módulo e por filial
@@ -48,9 +52,15 @@ React · Vite · JavaScript · Cloudflare Workers · API própria · jsPDF · Le
 
 ## Telas
 
-| Produção | Rotas de entrega | Relatório gerencial |
+| Abertura | Alerta de validade | Ranking comercial |
 | --- | --- | --- |
-| ![](screenshots/02-producao.png) | ![](screenshots/03-rotas.png) | ![](screenshots/04-relatorio.png) |
+| ![](screenshots/01-carregando.png) | ![](screenshots/03-alerta-validade.png) | ![](screenshots/04-ranking.png) |
+
+**Módulos**
+
+![Módulos do sistema](screenshots/05-modulos.png)
+
+*Telas com dados fictícios de demonstração. Nomes de pessoas, clientes e da empresa ocultados.*
 
 ## Demonstração
 
